@@ -1,0 +1,11 @@
+area,kpi,definition,owner,frequency,target,month_1,month_2,month_3,status
+Activity,First meetings held,"Meetings with a new prospect that actually happened",SDR,Weekly,20 per month,14,18,22,On track
+Activity,Personal outreach sent,"Researched, one-to-one messages (not bulk sequences)",SDR,Weekly,120 per month,90,110,125,On track
+Pipeline,New qualified opportunities,"Deals that passed discovery (stage 2+)",AE,Monthly,8 per month,5,7,8,On track
+Pipeline,Pipeline coverage,"Weighted pipeline divided by remaining quarter target",Head of Sales,Weekly,3x,2.1x,2.6x,3.2x,On track
+Conversion,Meeting to opportunity,"Share of first meetings that become qualified opportunities",AE,Monthly,35%,30%,33%,36%,On track
+Conversion,Win rate,"Won deals divided by all closed deals (won + lost)",Head of Sales,Quarterly,25%,18%,22%,24%,Watch
+Velocity,Sales cycle length,"Days from first meeting to signed contract",Head of Sales,Quarterly,120 days,150,140,130,Watch
+Value,Average deal size,"Average first-year value of won deals",Head of Sales,Quarterly,€60k,€48k,€55k,€62k,On track
+Retention,Net revenue retention,"Revenue from last year's clients this year, divided by their revenue last year",Account Manager,Quarterly,110%,104%,106%,108%,Watch
+Forecast,Forecast accuracy,"Actual revenue divided by forecast at the start of the month",Head of Sales,Monthly,90% to 110%,78%,88%,96%,On track

@@ -1,0 +1,8 @@
+step,day,channel,goal,message_angle,owner,personal_touch
+1,Day 1,LinkedIn connection,Get noticed,"No pitch. A short note about something specific they posted or shipped",SDR,Reference their post or a company event
+2,Day 3,Email,Start a conversation,"Trigger event + a problem similar companies face + one open question",SDR,Mention the trigger you found in research
+3,Day 7,LinkedIn message,Add value,"Share one useful thing: a short case, a benchmark, an article. No ask",SDR,Pick something tied to their industry
+4,Day 10,Phone,Get a meeting,"Two-minute call. Ask the open question from step 2",SDR or AE,Call at a time that fits their time zone
+5,Day 14,Email,Offer a reason to talk,"A concrete idea or observation about their situation. Ask for 20 minutes",AE,Name a peer company (anonymised) with a similar problem
+6,Day 21,Email,Close the loop,"Polite last message. Leave the door open for later",SDR,Say when you will check in again
+7,Day 90,Any,Re-engage,"New trigger, new angle. Start again from step 2",SDR,Only if something actually changed

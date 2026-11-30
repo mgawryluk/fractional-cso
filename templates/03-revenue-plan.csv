@@ -1,0 +1,7 @@
+segment,revenue_type,q1_eur,q2_eur,q3_eur,q4_eur,year_total_eur,share_of_total,avg_deal_eur,deals_needed,notes
+Existing clients,Renewals and continuation,700000,700000,720000,740000,2860000,57%,,,"Top 10 clients, monthly retainers"
+Existing clients,Upsell (new projects),100000,150000,150000,200000,600000,12%,60000,10,"Account Manager starts in Q2"
+New clients,Enterprise (500+ employees),100000,200000,300000,350000,950000,19%,120000,8,"Long cycle, 4 to 6 months"
+New clients,Mid-market (100 to 500 employees),80000,120000,140000,160000,500000,10%,50000,10,"Main outbound segment"
+New clients,Partner referrals,20000,20000,30000,30000,100000,2%,25000,4,"Two active partners"
+TOTAL,,1000000,1190000,1340000,1480000,5010000,100%,,32,

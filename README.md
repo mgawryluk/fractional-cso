@@ -15,6 +15,7 @@ All the examples are made up. The numbers are realistic, but no real client is b
 | [KPI scorecard](templates/05-kpi-scorecard.csv) | Track 10 metrics, from activity to forecast accuracy | Setting up reporting for the board or the team |
 | [ICP and account research](templates/06-ideal-customer-profile.md) | Decide who to target and research each account properly | Before any outbound campaign |
 | [Outreach plan](templates/07-outreach-plan.csv) | Run a personal, multi-channel sequence over three weeks | Launching outbound that doesn't feel automated |
+| [Deal conversation review](templates/08-deal-conversation-review.md) | Plan or review a sales conversation in seven stages, and find a rep's weakest stage | Before a key meeting, after a lost deal, or in a coaching one-to-one |
 
 ## How I'd start
 
